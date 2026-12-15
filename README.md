@@ -12,7 +12,7 @@ Research and writing: [ducnt.dev](https://ducnt.dev)
 - [gotify/server#1120](https://github.com/gotify/server/pull/1120) (merged, Dec 2026): return HTTP 400 instead of a server error when a user is renamed to an existing name, with a regression test. Fixes [#1116](https://github.com/gotify/server/issues/1116).
 
 <details>
-<summary>11 more (16 in total, also at <a href="https://ducnt.dev/open-source/">ducnt.dev/open-source</a>)</summary>
+<summary>12 more (17 in total, also at <a href="https://ducnt.dev/open-source/">ducnt.dev/open-source</a>)</summary>
 
 - [kunchenguid/no-mistakes#1898](https://github.com/kunchenguid/no-mistakes/pull/1898) (merged, Dec 2026): branch-sync custody recovery for runs that failed before any pipeline step, with regression tests.
 - [mui/material-ui#50090](https://github.com/mui/material-ui/pull/50090) (in review): remove quadratic regex backtracking in the API docs builder's `getComponentImports`, with a regression test. Fixes [#50089](https://github.com/mui/material-ui/issues/50089).
@@ -25,5 +25,6 @@ Research and writing: [ducnt.dev](https://ducnt.dev)
 - [go-sql-driver/mysql#1877](https://github.com/go-sql-driver/mysql/pull/1877) (in review): `interpolateParams` returns `driver.ErrSkip` (falling back to a server-side prepared statement) when the trailing SQL exceeds `maxAllowedPacket`, with a regression test. Fixes [#1876](https://github.com/go-sql-driver/mysql/issues/1876).
 - [sympy/sympy#31764](https://github.com/sympy/sympy/pull/31764) (in review): `combsimp` keeps the order of noncommutative factors instead of merging and reordering them, with a regression test. Fixes [#31757](https://github.com/sympy/sympy/issues/31757).
 - [RuoJi6/ARTEX#280](https://github.com/RuoJi6/ARTEX/pull/280) (in review): the findings evidence ZIP now includes screenshots of task-based findings, with a regression test. Fixes [#279](https://github.com/RuoJi6/ARTEX/issues/279).
+- [openhab/openhab-core#6126](https://github.com/openhab/openhab-core/pull/6126) (in review): fix ClassCastException for contact channels in ChannelValueConverterConfig. Fixes [#6123](https://github.com/openhab/openhab-core/issues/6123).
 
 </details>
