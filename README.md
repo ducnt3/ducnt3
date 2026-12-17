@@ -12,7 +12,7 @@ Research and writing: [ducnt.dev](https://ducnt.dev)
 - [tortoise/tortoise-orm#2451](https://github.com/tortoise/tortoise-orm/pull/2451) (merged, Dec 2026): `DateField` now normalizes datetime values to dates when reading them, with a regression test. Fixes [#2450](https://github.com/tortoise/tortoise-orm/issues/2450).
 
 <details>
-<summary>18 more (23 in total, also at <a href="https://ducnt.dev/open-source/">ducnt.dev/open-source</a>)</summary>
+<summary>19 more (24 in total, also at <a href="https://ducnt.dev/open-source/">ducnt.dev/open-source</a>)</summary>
 
 - [bjarneo/cliamp#796](https://github.com/bjarneo/cliamp/pull/796) (merged, Dec 2026): MPRIS Properties now answer an unknown interface with a named error and message, which stopped playerctld from crashing, with a regression test. Fixes [#792](https://github.com/bjarneo/cliamp/issues/792).
 - [tox-dev/tox#4686](https://github.com/tox-dev/tox/pull/4686) (merged, Dec 2026): tox recreates a virtual environment after it is moved or copied to another directory, so console scripts use the interpreter at the new location, with a regression test. Fixes [#4661](https://github.com/tox-dev/tox/issues/4661).
@@ -21,6 +21,7 @@ Research and writing: [ducnt.dev](https://ducnt.dev)
 - [Graphify-Labs/graphify#6129](https://github.com/Graphify-Labs/graphify/pull/6129) (in review): The PowerShell extractor now resolves calls to functions declared with a scope modifier such as `global:` or `script:`, with a regression test. Fixes [#6128](https://github.com/Graphify-Labs/graphify/issues/6128).
 - [mui/material-ui#50090](https://github.com/mui/material-ui/pull/50090) (in review): remove quadratic regex backtracking in the API docs builder's `getComponentImports`, with a regression test. Fixes [#50089](https://github.com/mui/material-ui/issues/50089).
 - [odysseus-dev/odysseus#7481](https://github.com/odysseus-dev/odysseus/pull/7481) (in review): The calendar tool now treats blank `local_start`/`local_end` placeholders as not provided instead of rejecting the whole call, with regression tests. Fixes [#7480](https://github.com/odysseus-dev/odysseus/issues/7480).
+- [mvanhorn/last30days-skill#1906](https://github.com/mvanhorn/last30days-skill/pull/1906) (in review): pass the server version to the engine so the report badge is not v?. Fixes [#1905](https://github.com/mvanhorn/last30days-skill/issues/1905).
 - [headroomlabs-ai/headroom#5303](https://github.com/headroomlabs-ai/headroom/pull/5303) (in review): Memory sync now names Claude Code project folders the way Claude Code does, so paths with drive letters, dots, underscores or spaces map to the right folder, with tests. Fixes [#5302](https://github.com/headroomlabs-ai/headroom/issues/5302).
 - [iamkun/dayjs#3409](https://github.com/iamkun/dayjs/pull/3409) (in review): instance `localeData()` month and weekday names for a given date now use the localeData's locale instead of the date's own, with a regression test. Fixes [#3408](https://github.com/iamkun/dayjs/issues/3408).
 - [harness/harness#3758](https://github.com/harness/harness/pull/3758) (in review): the SSH server now offers the post-quantum hybrid key exchange mlkem768x25519-sha256, with a handshake test. Fixes [#3755](https://github.com/harness/harness/issues/3755).
