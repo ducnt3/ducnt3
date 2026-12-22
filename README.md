@@ -103,6 +103,6 @@ Research and writing: [ducnt.dev](https://ducnt.dev)
 - [jaegertracing/jaeger-ui#5056](https://github.com/jaegertracing/jaeger-ui/pull/5056) (in review): the search form no longer crashes when `maxLookback` is shorter than the smallest standard time range, with regression tests. Fixes [#5045](https://github.com/jaegertracing/jaeger-ui/issues/5045).
 - [thClaws/thClaws#256](https://github.com/thClaws/thClaws/pull/256) (in review): the bash tool's virtualenv auto-activation quotes the venv path and uses the POSIX `.` instead of `source`, so it works in folders with spaces and under dash; integration test included. Fixes [#254](https://github.com/thClaws/thClaws/issues/254).
 - [trezor/trezor-suite#36582](https://github.com/trezor/trezor-suite/pull/36582) (in review): Cardano addresses requested with `showOnTrezor: false` are no longer shown on the device, matching the other networks, with a regression test. Fixes [#36439](https://github.com/trezor/trezor-suite/issues/36439).
-- [trezor/trezor-suite#36706](https://github.com/trezor/trezor-suite/pull/36706) (in review): start BioAuth 24-hour re-validation when enabled in a running app. Fixes [#36673](https://github.com/trezor/trezor-suite/issues/36673).
+- [trezor/trezor-suite#36706](https://github.com/trezor/trezor-suite/pull/36706) (in review): enabling BioAuth in a running app now starts the 24-hour re-validation timeout for the current session, with a regression test. Fixes [#36673](https://github.com/trezor/trezor-suite/issues/36673).
 
 </details>
